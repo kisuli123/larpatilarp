@@ -1,0 +1,9 @@
+{
+  "players": {
+    "00000000-0000-0000-0000-000000000000": {
+      "cosmetics": ["cape:astral", "hat:wizard", "wings:demon", "aura:stars", "trail:astral", "ribbon:star", "hitfx:electric", "knife:katana:astral"],
+      "killEffect": "lightning"
+    },
+    "11111111-1111-1111-1111-111111111111": ["cape", "hat:halo"]
+  }
+}

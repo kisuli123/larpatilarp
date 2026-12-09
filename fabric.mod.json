@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "larpcosmetics",
+  "version": "${version}",
+  "name": "LarpCosmetics",
+  "description": "Cosmetics (cape, hat, wings) that every player with this mod can see.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["fi.larp.cosmetics.LarpCosmetics"]
+  },
+  "mixins": ["larpcosmetics.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
