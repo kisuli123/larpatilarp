@@ -12,7 +12,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy pillow
-      - run: python tools/gen/run.py
+      - run: python gen.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
